@@ -44,6 +44,7 @@ Static site with a small Python generator.
 
 ## Working agreements
 
+- **Guide, don't do.** The owner is learning and wants to make every change themselves. Explain each step (what to edit or run, why, what to expect), let them do it, then help read the result. Only edit files, build, commit or push yourself when explicitly asked. The points below about branches and pushing describe the workflow the owner follows, with your guidance.
 - Do not add `Co-Authored-By: Claude` or session trailers to commits; the owner removed them from history.
 - For visible design changes, push a branch and let the owner review (they often merge via PR). Small, explicitly requested edits can go straight to `main`.
 - Never invent content (projects, roadmap progress, credentials). Ask the owner.
